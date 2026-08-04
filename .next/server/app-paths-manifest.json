@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/dashboard/returns/route": "app/api/dashboard/returns/route.js",
+  "/api/dashboard/activities/route": "app/api/dashboard/activities/route.js",
+  "/api/dashboard/status/route": "app/api/dashboard/status/route.js",
+  "/api/dashboard/summary/route": "app/api/dashboard/summary/route.js",
+  "/data-retur/[resi]/page": "app/data-retur/[resi]/page.js",
+  "/api/import/route": "app/api/import/route.js",
+  "/import-excel/page": "app/import-excel/page.js",
+  "/data-retur/page": "app/data-retur/page.js",
+  "/import-excel/riwayat/page": "app/import-excel/riwayat/page.js",
+  "/page": "app/page.js",
+  "/paste-resi/page": "app/paste-resi/page.js",
+  "/scan-resi/page": "app/scan-resi/page.js"
+}

@@ -1,0 +1,83 @@
+{
+  "pages": {
+    "/not-found": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/not-found-49658fc23858f9f1.js"
+    ],
+    "/_not-found/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/app/_not-found/page-c1bbe1b4bc8170a6.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/css/738f5718bb8025b7.css",
+      "static/chunks/app/layout-e80bdb5534a7d84c.js"
+    ],
+    "/data-retur/[resi]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/data-retur/[resi]/page-314bcf458724fd0a.js"
+    ],
+    "/import-excel/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/import-excel/page-e5baf318d6f853b0.js"
+    ],
+    "/data-retur/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/data-retur/page-7a81db5e3b8ecc9c.js"
+    ],
+    "/import-excel/riwayat/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/import-excel/riwayat/page-2a95df057c0b7fc8.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/page-2355ad8a92b17144.js"
+    ],
+    "/paste-resi/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/paste-resi/page-99bbd580c8f0ae26.js"
+    ],
+    "/scan-resi/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-076d2a097bf5cf13.js",
+      "static/chunks/117-d02636e0c227c3fb.js",
+      "static/chunks/main-app-6eee6b31a102dbc6.js",
+      "static/chunks/972-6ceeacf53171ec26.js",
+      "static/chunks/app/scan-resi/page-b0e85a013410b2a6.js"
+    ]
+  }
+}
